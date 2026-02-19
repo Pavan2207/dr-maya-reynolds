@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  /* Warm therapeutic color palette */
+  --background: #fafaf9;
+  --foreground: #1c1917;
+  
+  /* Primary colors - warm sage green */
+  --primary-50: #f6f7f6;
+  --primary-100: #e8ebe8;
+  --primary-200: #d1d8d1;
+  --primary-300: #a8b8a8;
+  --primary-400: #7a967a;
+  --primary-500: #5a7a5a;
+  --primary-600: #4a624a;
+  --primary-700: #3d503d;
+  --primary-800: #344234;
+  --primary-900: #2b372b;
+  
+  /* Secondary colors - warm neutrals */
+  --secondary-50: #fafaf8;
+  --secondary-100: #f5f5f0;
+  --secondary-200: #e8e8e0;
+  --secondary-300: #d4d4c8;
+  --secondary-400: #b8b8a8;
+  --secondary-500: #9c9c88;
+  --secondary-600: #7a7a68;
+  --secondary-700: #626250;
+  --secondary-800: #4e4e3e;
+  --secondary-900: #3e3e32;
+  
+  /* Accent colors - soft terracotta */
+  --accent-50: #fdf8f6;
+  --accent-100: #fbece6;
+  --accent-200: #f6d9cd;
+  --accent-300: #edbfad;
+  --accent-400: #e19d85;
+  --accent-500: #d67d5e;
+  --accent-600: #c45d3e;
+  --accent-700: #a34a32;
+  --accent-800: #843c2b;
+  --accent-900: #6b3225;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  /* Primary - sage green */
+  --color-primary-50: var(--primary-50);
+  --color-primary-100: var(--primary-100);
+  --color-primary-200: var(--primary-200);
+  --color-primary-300: var(--primary-300);
+  --color-primary-400: var(--primary-400);
+  --color-primary-500: var(--primary-500);
+  --color-primary-600: var(--primary-600);
+  --color-primary-700: var(--primary-700);
+  --color-primary-800: var(--primary-800);
+  --color-primary-900: var(--primary-900);
+  
+  /* Secondary - warm neutrals */
+  --color-secondary-50: var(--secondary-50);
+  --color-secondary-100: var(--secondary-100);
+  --color-secondary-200: var(--secondary-200);
+  --color-secondary-300: var(--secondary-300);
+  --color-secondary-400: var(--secondary-400);
+  --color-secondary-500: var(--secondary-500);
+  --color-secondary-600: var(--secondary-600);
+  --color-secondary-700: var(--secondary-700);
+  --color-secondary-800: var(--secondary-800);
+  --color-secondary-900: var(--secondary-900);
+  
+  /* Accent - terracotta */
+  --color-accent-50: var(--accent-50);
+  --color-accent-100: var(--accent-100);
+  --color-accent-200: var(--accent-200);
+  --color-accent-300: var(--accent-300);
+  --color-accent-400: var(--accent-400);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+  --color-accent-700: var(--accent-700);
+  --color-accent-800: var(--accent-800);
+  --color-accent-900: var(--accent-900);
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1c1917;
+    --foreground: #fafaf9;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
